@@ -154,3 +154,6 @@
 3-0-thursday_2026-11-12a.pgn: 1038
 3-0-thursday_2026-11-12b.pgn: 612
 3-0-thursday_2026-11-12c.pgn: 343
+3-0-thursday_2026-11-19a.pgn: 1107
+3-0-thursday_2026-11-19b.pgn: 616
+3-0-thursday_2026-11-19c.pgn: 393
