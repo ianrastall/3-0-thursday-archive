@@ -157,3 +157,8 @@
 3-0-thursday_2026-11-19a.pgn: 2026 3 0 Thursday November 19 First
 3-0-thursday_2026-11-19b.pgn: 2026 3 0 Thursday November 19 Second
 3-0-thursday_2026-11-19c.pgn: 2026 3 0 Thursday November 19 Third
+3-0-thursday_2026-11-26a.pgn: 2026 3 0 Thursday November 26 First
+3-0-thursday_2026-11-26b.pgn: 2026 3 0 Thursday November 26 Second
+3-0-thursday_2026-11-26c.pgn: 2026 3 0 Thursday November 26 Third
+3-0-thursday_2026-12-03a.pgn: 2026 3 0 Thursday December 03 First
+3-0-thursday_2026-12-03b.pgn: 2026 3 0 Thursday December 03 Second

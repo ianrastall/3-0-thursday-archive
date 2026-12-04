@@ -1906,5 +1906,65 @@
     "games": 393,
     "url": "https://github.com/ianrastall/3-0-thursday-archive/raw/main/2026/3-0-thursday_2026-11-19c.zip",
     "sha256": "65e0b43b4e315de60c28dcdf0ef2c3b523e1c692655cfece7eebf95e0147605d"
+  },
+  {
+    "pgn": "3-0-thursday_2026-11-26a.pgn",
+    "zip": "3-0-thursday_2026-11-26a.zip",
+    "year": 2026,
+    "date": "2026-11-26",
+    "session": "First",
+    "event": "3-0 Thursday",
+    "sourceEvent": "2026 3 0 Thursday November 26 First",
+    "games": 847,
+    "url": "https://github.com/ianrastall/3-0-thursday-archive/raw/main/2026/3-0-thursday_2026-11-26a.zip",
+    "sha256": "54b30c43d8d94ab7fed71ab67d9b946a002669cf21ccbe8eab3fc2dc3285427e"
+  },
+  {
+    "pgn": "3-0-thursday_2026-11-26b.pgn",
+    "zip": "3-0-thursday_2026-11-26b.zip",
+    "year": 2026,
+    "date": "2026-11-26",
+    "session": "Second",
+    "event": "3-0 Thursday",
+    "sourceEvent": "2026 3 0 Thursday November 26 Second",
+    "games": 518,
+    "url": "https://github.com/ianrastall/3-0-thursday-archive/raw/main/2026/3-0-thursday_2026-11-26b.zip",
+    "sha256": "f93a0eb263c3bf1ae597d8c5f39613a3d8231758e2928e31850a1c09ffbdefee"
+  },
+  {
+    "pgn": "3-0-thursday_2026-11-26c.pgn",
+    "zip": "3-0-thursday_2026-11-26c.zip",
+    "year": 2026,
+    "date": "2026-11-26",
+    "session": "Third",
+    "event": "3-0 Thursday",
+    "sourceEvent": "2026 3 0 Thursday November 26 Third",
+    "games": 333,
+    "url": "https://github.com/ianrastall/3-0-thursday-archive/raw/main/2026/3-0-thursday_2026-11-26c.zip",
+    "sha256": "9120276078a3b6125a49f7b025414c6de400b18b061e719d9a391c717c00477a"
+  },
+  {
+    "pgn": "3-0-thursday_2026-12-03a.pgn",
+    "zip": "3-0-thursday_2026-12-03a.zip",
+    "year": 2026,
+    "date": "2026-12-03",
+    "session": "First",
+    "event": "3-0 Thursday",
+    "sourceEvent": "2026 3 0 Thursday December 03 First",
+    "games": 874,
+    "url": "https://github.com/ianrastall/3-0-thursday-archive/raw/main/2026/3-0-thursday_2026-12-03a.zip",
+    "sha256": "4733c254de4097bc63a90f684cd609510dfe4a19c4aea8f9d6e22c0c6a3448fd"
+  },
+  {
+    "pgn": "3-0-thursday_2026-12-03b.pgn",
+    "zip": "3-0-thursday_2026-12-03b.zip",
+    "year": 2026,
+    "date": "2026-12-03",
+    "session": "Second",
+    "event": "3-0 Thursday",
+    "sourceEvent": "2026 3 0 Thursday December 03 Second",
+    "games": 624,
+    "url": "https://github.com/ianrastall/3-0-thursday-archive/raw/main/2026/3-0-thursday_2026-12-03b.zip",
+    "sha256": "9c13814b52bcb38f088339854ab754bebf75787a7ca5fc7b7c248adfe7bc8359"
   }
 ]
